@@ -1,0 +1,10 @@
+{
+  "name": "daniel-nimmrichter-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy:cloudflare": "npm run build && wrangler pages deploy dist-landingpage --project-name=daniel-nimmrichter --commit-dirty=true"
+  }
+}
