@@ -1,0 +1,4 @@
+[submodule "vt-website"]
+	path = vt-website
+	url = https://github.com/nimmdaniel/Vitaltrainer-website.git
+	branch = main
